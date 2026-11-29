@@ -9,8 +9,8 @@
   },
   {
     "id": "adjust_price_20261231",
-    "title": "调价通知",
-    "message": "各位用户：\n先说一句感谢。从这款App上架到今天，是你们的反馈让它们一步步走到现在——很多功能就是根据热心用户的反馈做的。\n自2027年开始，App的买断价格将由 88 元调整为 128 元。\n涨价不是心血来潮。过去一段时间，我们在语音生成的音质、批量导出的稳定性上投入了不少成本，接下来还会继续迭代。\n买断制意味着后续所有更新都不额外收费，价格需要能支撑得住长期维护。\n几点说明：已购买的老用户不受任何影响，无需补差价，后续更新照常免费。\n元旦前购买的用户，仍按 88 元结算，且享受新版本全部功能。\n调价仅针对买断版，Free用户试用政策不变。\n如果你正好在犹豫要不要入手，元旦前是最后一个 88 元的窗口。\n有任何问题或建议，欢迎随时在群里找我。\n—— 开发者",
+    "title": "价格调整公告\nPrice Adjustment Announcement",
+    "message": "大家好，自 2027 年起，买断价将会往上调整，用于支撑后续功能迭代。\n老用户不受影响；元旦前购买仍按 88 元结算，享受全部新功能。Free 用户政策不变。\nHello everyone, starting from 2027, the buyout price will be adjusted upwards to support subsequent feature iterations. Existing users are not affected; purchases before the New Year will still be settled at 88 yuan, enjoying all new features. The Free user policy remains unchanged.",
     "publishedAt": "2026-11-28",
     "level": "info",
     "isPinned": true,
